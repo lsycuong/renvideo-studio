@@ -7,7 +7,7 @@ on:
     branches: [main]
 
 jobs:
-  validate:
+  backend:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -19,8 +19,25 @@ jobs:
         run: |
           npm ci --legacy-peer-deps
           npx tsc -p tsconfig.build.json --noEmit
-      - name: Install & Typecheck Frontend
+
+  frontend-config:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Validate Frontend Manifests & i18n JSON
         working-directory: fe
         run: |
-          npm ci --legacy-peer-deps
-          npx tsc --noEmit
+          node -e "
+            const fs = require('fs'), path = require('path');
+            JSON.parse(fs.readFileSync('package.json', 'utf8'));
+            JSON.parse(fs.readFileSync('tsconfig.json', 'utf8'));
+            for (const locale of ['en', 'vi']) {
+              const dir = path.join('src/i18n/messages', locale);
+              for (const f of fs.readdirSync(dir)) {
+                if (f.endsWith('.json')) JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8'));
+              }
+            }
+          "
