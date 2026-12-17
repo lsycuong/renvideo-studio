@@ -1,0 +1,43 @@
+{
+  "ai_agent_open": "AI Agent Open",
+  "earn_credits": "Earn Credits",
+  "sale_badge": "Sale of 20%",
+  "sign_in": "Sign in",
+  "home": "Home",
+  "videoAi": "Video AI",
+  "imageAi": "Image AI",
+  "pricing": "Pricing",
+  "textToVideo": "Text to Video",
+  "textToVideoDesc": "Turn ideas into vivid cinematic videos",
+  "imageToVideo": "Image to Video",
+  "imageToVideoDesc": "Animate your static photos with AI",
+  "referenceVideo": "Reference Video",
+  "referenceVideoDesc": "Create videos based on a style guide",
+  "aiMusicVideo": "AI Music Video",
+  "aiMusicVideoDesc": "Create professional MVs with AI",
+  "aiFilm": "AI Film",
+  "aiFilmDesc": "Produce cinema-quality short films",
+  "mimicMotionVideo": "Mimic Motion Video",
+  "mimicMotionVideoDesc": "Replace objects in the original video with new objects from the image.",
+  "textToImage": "Text to Image",
+  "textToImageDesc": "Generate artwork from descriptions",
+  "imageToImage": "Image to Image",
+  "imageToImageDesc": "Transform styles of existing images",
+  "startNow": "Get Started",
+  "start": "Get Started",
+  "dashboard": "Dashboard",
+  "settings": "Settings",
+  "logout": "Log Out",
+  "notifications": {
+    "title": "Notifications",
+    "mark_all_read": "Mark all as read",
+    "empty": "No new notifications",
+    "recent": "Recent",
+    "view_all": "View all",
+    "types": {
+      "system": "System",
+      "payment": "Payment",
+      "ai": "AI Studio"
+    }
+  }
+}

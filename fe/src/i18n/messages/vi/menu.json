@@ -1,0 +1,24 @@
+{
+  "profile": "Hồ sơ",
+  "my_account": "Tài khoản",
+  "logout": "Đăng xuất",
+  "AI": "AI Studio",
+  "my_creations": "Tác phẩm của tôi",
+  "get_credits": "Nhận thêm Credits",
+  "refer_friend": "Giới thiệu bạn bè",
+  "pricing": "Bảng giá",
+  "easy_mode": "Chế độ đơn giản",
+  "side_bar": {
+    "home": "Trang chủ",
+    "explore": "Khám phá",
+    "create_new": "Tạo mới",
+    "easy_mode": "Chế độ đơn giản",
+    "workspace": "Không gian làm việc",
+    "ai_video_tools": "Công cụ Video AI",
+    "ai_image_tools": "Công cụ Ảnh AI",
+    "pro_member": "Thành viên Pro",
+    "my_creations": "Tác phẩm của tôi",
+    "earn_credits": "Nhận credits",
+    "upgrade_pro": "Nâng cấp Pro"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "profile": "Profile",
+  "my_account": "My account",
+  "get_credits": "Get credits",
+  "logout": "Logout",
+  "AI": "AI Studio",
+  "my_creations": "My Creations",
+  "refer_friend": "Refer a friend",
+  "pricing": "Pricing",
+  "easy_mode": "Easy mode",
+  "side_bar": {
+    "home": "Home",
+    "explore": "Explore",
+    "create_new": "Create New",
+    "easy_mode": "Easy mode",
+    "workspace": "Work space",
+    "ai_video_tools": "AI video tools",
+    "ai_image_tools": "AI image tools",
+    "pro_member": "Pro member",
+    "my_creations": "My Creations",
+    "earn_credits": "Earn credits",
+    "upgrade_pro": "Upgrade Pro"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "ai_agent_open": "AI Agent đã sẵn sàng",
+  "earn_credits": "Nhận Credits",
+  "sale_badge": "Giảm đến 20%",
+  "sign_in": "Đăng nhập",
+  "home": "Trang chủ",
+  "videoAi": "Video AI",
+  "imageAi": "Hình ảnh AI",
+  "pricing": "Bảng giá",
+  "textToVideo": "Văn bản sang Video",
+  "textToVideoDesc": "Biến ý tưởng chữ viết thành phim sống động",
+  "imageToVideo": "Hình ảnh sang Video",
+  "imageToVideoDesc": "Thổi hồn chuyển động vào ảnh tĩnh",
+  "referenceVideo": "Video Tham chiếu",
+  "referenceVideoDesc": "Tạo video dựa trên phong cách mẫu",
+  "aiMusicVideo": "Video Âm nhạc AI",
+  "aiMusicVideoDesc": "Sáng tạo MV chuyên nghiệp với AI",
+  "aiFilm": "Phim ngắn AI",
+  "aiFilmDesc": "Sản xuất phim chất lượng điện ảnh",
+  "textToImage": "Văn bản sang Ảnh",
+  "textToImageDesc": "Tạo tác phẩm nghệ thuật từ mô tả",
+  "imageToImage": "Ảnh sang Ảnh",
+  "imageToImageDesc": "Biến đổi phong cách hình ảnh có sẵn",
+  "mimicMotionVideo": "Bắt chước chuyển động",
+  "mimicMotionVideoDesc": "Thay thế vật thể trong video gốc bằng đối tượng mới từ hình ảnh.",
+  "startNow": "Bắt đầu ngay",
+  "start": "Bắt đầu ngay",
+  "dashboard": "Bảng điều khiển",
+  "settings": "Cài đặt",
+  "logout": "Đăng xuất",
+  "notifications": {
+    "title": "Thông báo",
+    "mark_all_read": "Đánh dấu đã đọc hết",
+    "empty": "Bạn chưa có thông báo mới",
+    "recent": "Gần đây",
+    "view_all": "Xem tất cả",
+    "types": {
+      "system": "Hệ thống",
+      "payment": "Thanh toán",
+      "ai": "AI Studio"
+    }
+  }
+}

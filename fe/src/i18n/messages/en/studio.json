@@ -1,0 +1,145 @@
+{
+  "generate": {
+    "model": "Model",
+    "input_engine": "Input Engine",
+    "ready": "Ready",
+    "source_image": "Source Image",
+    "source_video": "Source Video",
+    "upload_hint_image": "PNG, JPG, WEBP (Max 50MB)",
+    "upload_hint_video": "MP4, MOV (Max 50MB)",
+    "text_prompt": "Text Prompt",
+    "translate": "Translate",
+    "prompt_placeholder": "Describe your idea for {title}...",
+    "output_title": "Output Configuration",
+    "durations_label": "Duration: {seconds}s",
+    "resolution": "Resolution",
+    "default_label": "Default",
+    "recommended_hint": "Recommended for this model",
+    "ai_voice": "AI Voice",
+    "style": "Style",
+    "choose_voice": "Choose a voice",
+    "library_voice": "Library of voice recordings",
+    "change_action": "Change",
+    "bgm_title": "Background Music",
+    "bgm_options": {
+      "with_music": {
+        "label": "With Music",
+        "desc": "Auto-generate music"
+      },
+      "no_music": {
+        "label": "No Music",
+        "desc": "Silent video"
+      }
+    },
+    "required_label": "Credits required:",
+    "tooltip_title": "Usage Details",
+    "model_label": "Model: {name}",
+    "duration_label": "Duration",
+    "estimated_label": "Estimated:",
+    "credits_suffix": "Credits",
+    "generate": "Generate",
+    "original_audio": "Original audio",
+    "history": {
+      "title": "History",
+      "inspirations": "Inspirations",
+      "download": "Download",
+      "no_generations": "No generations yet",
+      "generating": "Generating your masterpiece..."
+    },
+    "labels": {
+      "audio_input": "Audio Track",
+      "video_ref": "Reference Video",
+      "object_target": "Target Object",
+      "subject_images": "Model/Style Images",
+      "product_images": "Product Photos",
+      "audio_hint": "Supports MP3, WAV (10s - 180s)",
+      "video_hint": "Supports MP4, MOV (Duration: 2s - 10s)"
+    }
+  },
+  "categories": {
+    "video": "Video",
+    "image": "Image",
+    "avatar": "AI Avatar",
+    "shorts": "Short Video",
+    "music": "Music",
+    "social": "Social",
+    "marketing": "Marketing"
+  },
+  "features": {
+    "text2vid": {
+      "name": "Text to Video",
+      "title": "AI Text to Video",
+      "desc": "Transform text ideas into vivid videos."
+    },
+    "img2vid": {
+      "name": "Image to Video",
+      "title": "AI Image to Video",
+      "desc": "Bring static images to life with AI motion."
+    },
+    "ref2vid": {
+      "name": "Reference Video",
+      "title": "Reference Video",
+      "desc": "Create videos based on a motion template."
+    },
+    "replace": {
+      "name": "Replace Video",
+      "title": "Video Object Replacement",
+      "desc": "Replace objects, clothing, or characters in the original video with new objects from images."
+    },
+    "ai-mv": {
+      "name": "AI Music Video",
+      "title": "AI Music Video",
+      "desc": "Create artistic music videos."
+    },
+    "ad-film": {
+      "name": "AD-Film One Click",
+      "title": "AI Commercials",
+      "desc": "Generate high-converting product advertisements in seconds."
+    },
+    "ai-shorts": {
+      "name": "AI Shorts",
+      "title": "Vertical Video",
+      "desc": "Generate short videos for TikTok/Reels."
+    },
+    "avatar": {
+      "name": "AI Avatar",
+      "title": "AI Avatar Speaker",
+      "desc": "Generate virtual presenters from text."
+    },
+    "mimic": {
+      "name": "Mimic Motion",
+      "title": "Mimic Motion AI",
+      "desc": "Replace objects, clothing, or characters in the original video with new objects from the image."
+    },
+    "animation": {
+      "name": "Animation",
+      "title": "AI Animation",
+      "desc": "Create professional 2D/3D animations."
+    },
+    "effects": {
+      "name": "AI Effects",
+      "title": "AI Visual Effects",
+      "desc": "Add special effects to your videos."
+    },
+    "vid2vid": {
+      "name": "Video to Video",
+      "title": "Video Transformation",
+      "desc": "Change the style of your videos."
+    },
+    "text2img": {
+      "name": "Text to Image",
+      "title": "AI Image Generation",
+      "desc": "Generate images from text prompts."
+    },
+    "img2img": {
+      "name": "Image to Image",
+      "title": "Image Transform",
+      "desc": "Transform one image into another."
+    },
+    "effects-img": {
+      "name": "Image Effects",
+      "title": "AI Image Effects",
+      "desc": "AI-powered effects for your photos."
+    }
+  }
+}

@@ -1,0 +1,14 @@
+node_modules/
+.next/
+dist/
+build/
+coverage/
+uploads/
+.env
+.env.*
+!.env.example
+*.log
+*.rar
+*.zip
+.DS_Store
+Thumbs.db

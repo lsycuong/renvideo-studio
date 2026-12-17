@@ -1,0 +1,146 @@
+{
+  "generate": {
+    "model": "Mô hình",
+    "input_engine": "Hệ thống nhập liệu",
+    "ready": "Sẵn sàng",
+    "source_image": "Hình ảnh nguồn",
+    "source_video": "Video nguồn",
+    "upload_hint_image": "PNG, JPG, WEBP (Tối đa 50MB)",
+    "upload_hint_video": "MP4, MOV (Tối đa 50MB)",
+    "text_prompt": "Mô tả văn bản",
+    "translate": "Dịch",
+    "prompt_placeholder": "Mô tả ý tưởng của bạn cho {title}...",
+    "output_title": "Cấu hình Output",
+    "durations_label": "Thời lượng: {seconds} giây",
+    "resolution": "Độ phân giải",
+    "default_label": "Mặc định",
+    "recommended_hint": "Khuyên dùng cho model này",
+    "style": "Phong cách",
+    "choose_voice": "Chọn giọng đọc",
+    "library_voice": "Thư viện giọng đọc",
+    "ai_voice": "Giọng đọc AI",
+    "change_action": "Thay đổi",
+    "bgm_title": "Nhạc nền (BGM)",
+    "bgm_options": {
+      "with_music": {
+        "label": "Có nhạc nền",
+        "desc": "Tự động tạo nhạc"
+      },
+      "no_music": {
+        "label": "Không nhạc",
+        "desc": "Video im lặng"
+      }
+    },
+    "required_label": "Credits yêu cầu:",
+    "tooltip_title": "Chi tiết sử dụng",
+    "model_label": "Mô hình: {name}",
+    "duration_label": "Thời lượng",
+    "estimated_label": "Ước tính:",
+    "credits_suffix": "Credits",
+    "generate": "Khởi tạo",
+    "original_audio": "Original audio",
+    "history": {
+      "title": "Lịch sử",
+      "inspirations": "Cảm hứng",
+      "download": "Tải về",
+      "no_generations": "Chưa có video nào",
+      "generating": "Đang khởi tạo kiệt tác của bạn..."
+    },
+    "labels": {
+      "audio_input": "File âm thanh (Audio)",
+      "video_ref": "Video tham chiếu",
+      "object_target": "Vật thể cần thay thế",
+      "subject_images": "Hình ảnh nhân vật/phong cách",
+      "product_images": "Hình ảnh sản phẩm",
+      "audio_hint": "Hỗ trợ MP3, WAV (10s - 180s)",
+      "video_hint": "Hỗ trợ MP4, MOV (Độ dài từ 2s - 10s)"
+    }
+  },
+  "categories": {
+    "edit": "Chỉnh sửa",
+    "video": "Video",
+    "image": "Hình ảnh",
+    "avatar": "Ảnh đại diện AI",
+    "shorts": "Video ngắn",
+    "music": "Âm nhạc",
+    "social": "Social",
+    "marketing": "Marketing"
+  },
+  "features": {
+    "text2vid": {
+      "name": "Văn bản sang Video",
+      "title": "AI Văn bản sang Video",
+      "desc": "Biến ý tưởng văn bản thành video sống động."
+    },
+    "img2vid": {
+      "name": "Hình ảnh sang Video",
+      "title": "AI Hình ảnh sang Video",
+      "desc": "Thổi hồn vào hình ảnh tĩnh bằng chuyển động AI."
+    },
+    "ref2vid": {
+      "name": "Video Tham chiếu",
+      "title": "Video Tham chiếu",
+      "desc": "Tạo video dựa trên chuyển động mẫu."
+    },
+    "replace": {
+      "name": "Thay thế Video",
+      "title": "Video Object Replace",
+      "desc": "Thay thế vật thể, quần áo hoặc nhân vật trong video gốc bằng đối tượng mới từ hình ảnh."
+    },
+    "avatar": {
+      "name": "AI Avatar",
+      "title": "Người dẫn chương trình AI",
+      "desc": "Tạo người dẫn chương trình ảo từ văn bản."
+    },
+    "mimic": {
+      "name": "Bắt chước chuyển động",
+      "title": "Bắt chước chuyển động",
+      "desc": "Thay thế vật thể, quần áo hoặc nhân vật trong video gốc bằng đối tượng mới từ hình ảnh."
+    },
+    "ai-mv": {
+      "name": "AI Music Video",
+      "title": "AI Music Video",
+      "desc": "Tạo video âm nhạc nghệ thuật."
+    },
+    "ad-film": {
+      "name": "AD-Film One Click",
+      "title": "Video Quảng Cáo",
+      "desc": "Tạo video quảng cáo chuyên nghiệp cho sản phẩm chỉ với một cú click."
+    },
+    "ai-shorts": {
+      "name": "AI Shorts",
+      "title": "Video khổ dọc",
+      "desc": "Tạo video ngắn cho TikTok/Reels."
+    },
+    "animation": {
+      "name": "Hoạt ảnh",
+      "title": "AI Hoạt ảnh",
+      "desc": "Tạo hoạt ảnh 2D/3D chuyên nghiệp."
+    },
+    "effects": {
+      "name": "Hiệu ứng AI",
+      "title": "Hiệu ứng kỹ xảo AI",
+      "desc": "Thêm hiệu ứng đặc biệt vào video."
+    },
+    "vid2vid": {
+      "name": "Video sang Video",
+      "title": "Chuyển đổi Video",
+      "desc": "Thay đổi phong cách video của bạn."
+    },
+    "text2img": {
+      "name": "Văn bản sang Ảnh",
+      "title": "Tạo ảnh AI",
+      "desc": "Tạo ảnh từ văn bản."
+    },
+    "img2img": {
+      "name": "Ảnh sang Ảnh",
+      "title": "Chuyển đổi Ảnh",
+      "desc": "Biến đổi ảnh này sang ảnh khác."
+    },
+    "effects-img": {
+      "name": "Hiệu ứng Ảnh",
+      "title": "Hiệu ứng Ảnh AI",
+      "desc": "Hiệu ứng AI cho hình ảnh."
+    }
+  }
+}
