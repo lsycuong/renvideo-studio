@@ -3,7 +3,9 @@ node_modules/
 dist/
 build/
 coverage/
-uploads/
+/be/public/uploads/
+/fe/public/uploads/
+/be/src/uploads/uploads_*
 .env
 .env.*
 !.env.example
