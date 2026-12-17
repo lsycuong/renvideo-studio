@@ -4,13 +4,8 @@ Full-stack AI video and image creation platform built with **NestJS 11**, **Bull
 
 ![Preview](docs/screenshots/preview.jpg)
 
-<details>
-<summary>More screenshots (Home Dashboard &amp; Landing)</summary>
-
 ![Home Dashboard](docs/screenshots/home.jpg)
 ![Landing Page](docs/screenshots/landing.jpg)
-
-</details>
 
 ## Features
 
@@ -61,4 +56,4 @@ npm run dev
 
 ## License
 
-Licensed under the [MIT License](LICENSE).
+Source-available for viewing and evaluation only. Modification, redistribution, or commercial use requires prior written permission from [Le Sy Cuong](mailto:lesycuong0167@gmail.com) — see [LICENSE](LICENSE).

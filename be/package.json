@@ -4,7 +4,6 @@
     "description":  "",
     "author":  "Le Sy Cuong",
     "private":  true,
-    "license":  "MIT",
     "scripts":  {
                     "build":  "nest build",
                     "format":  "prettier --write \"src/**/*.ts\" \"test/**/*.ts\"",
@@ -98,5 +97,6 @@
                                          ],
                  "coverageDirectory":  "../coverage",
                  "testEnvironment":  "node"
-             }
+             },
+    "license":  "SEE LICENSE IN LICENSE"
 }
