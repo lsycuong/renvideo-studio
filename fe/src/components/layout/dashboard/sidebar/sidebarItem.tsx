@@ -30,7 +30,6 @@ const SidebarItem = React.memo(({
   // Kiểm tra xem có đang ở trang App hay không (loại bỏ locale)
   const isAppPage = pathname === "/app" || pathname.startsWith("/app/");
 
-  // Debug để anh kiểm tra giá trị thực tế trên console server/client
   // console.log("Current Clean Pathname:", pathname);
 
   const handlePress = (e: React.MouseEvent) => {

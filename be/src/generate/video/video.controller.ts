@@ -173,7 +173,7 @@ export class VideoController {
   @Public()
   async getVoice(@Query('model') model: string) {
     if (!model) {
-      throw new BadRequestException('Tham số model là bắt buộc');
+      throw new BadRequestException('The model parameter is required');
     }
     return this.generationService.getVoice(model);
   }

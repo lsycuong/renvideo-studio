@@ -101,11 +101,11 @@ export default function SubscriptionModal({ isOpen, onClose }: any) {
       if (response.success && response.data?.checkout_url) {
         window.location.href = response.data.checkout_url;
       } else {
-        throw new Error("Mã phản hồi không hợp lệ từ Server");
+        throw new Error("Invalid response from server");
       }
     } catch (error: any) {
       console.error("PayPal Checkout Error:", error);
-      alert("Thất bại khi khởi tạo thanh toán: " + error.message);
+      alert("Failed to initialize checkout: " + error.message);
     }
   };
 

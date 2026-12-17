@@ -39,7 +39,7 @@ const USE_CASES = [
     image:
       "https://images.unsplash.com/photo-1611162617474-5b21e879e113?q=80&w=800&auto=format&fit=crop",
     stats: [
-      { label: "Tốc độ", value: "x10" },
+      { label: "Speed", value: "x10" },
       { label: "Engagement", value: "+300%" },
     ],
     features: ["Auto-Caption", "Trend AI", "Multi-format"],
@@ -54,7 +54,7 @@ const USE_CASES = [
     image:
       "https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=800&auto=format&fit=crop",
     stats: [
-      { label: "Chi phí", value: "-70%" },
+      { label: "Cost", value: "-70%" },
       { label: "ROI", value: "5x" },
     ],
     features: ["Brand Kit", "Team Roles", "Analytics"],
@@ -85,7 +85,7 @@ const USE_CASES = [
       "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?q=80&w=800&auto=format&fit=crop",
     stats: [
       { label: "Retention", value: "+150%" },
-      { label: "Tiết kiệm", value: "85%" },
+      { label: "Savings", value: "85%" },
     ],
     features: ["AI Tutor", "Multi-lang", "Interactive"],
   },
@@ -115,7 +115,7 @@ const USE_CASES = [
       "https://images.unsplash.com/photo-1511988617509-a57c8a288659?q=80&w=800&auto=format&fit=crop",
     stats: [
       { label: "Templates", value: "500+" },
-      { label: "Dễ dùng", value: "100%" },
+      { label: "Ease of Use", value: "100%" },
     ],
     features: ["Smart Edit", "Filters", "One-click"],
   },

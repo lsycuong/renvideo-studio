@@ -19,7 +19,7 @@ export class PlanService {
 
   async findByKey(key: string) {
     const plan = await this.planRepo.findOne({ where: { key } });
-    if (!plan) throw new NotFoundException('Gói cước không tồn tại');
+    if (!plan) throw new NotFoundException('Plan does not exist');
     return plan;
   }
 }

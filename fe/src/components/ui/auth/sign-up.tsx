@@ -113,7 +113,7 @@ export default function FormSignUp({
       setCountdown(30);
       setOtp(new Array(6).fill(""));
     } else {
-      setError(result.errors?.global || "Lỗi gửi lại mã");
+      setError(result.errors?.global || "Failed to resend verification code");
     }
   };
 
@@ -462,7 +462,7 @@ export default function FormSignUp({
               onClick={() => setStep((prev) => (prev - 1) as 1 | 2)}
               className="w-full cursor-pointer py-2 text-xs text-zinc-300 hover:text-white transition-colors flex items-center justify-center gap-1"
             >
-              <ChevronLeft size={14} /> Quay lại
+              <ChevronLeft size={14} /> Back
             </button>
           )}
         </form>

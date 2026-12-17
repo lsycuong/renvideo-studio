@@ -34,7 +34,7 @@ export class ViduProvider implements AIProvider {
     } catch (apiError: any) {
       this.logger.error(`Vidu API Error: ${apiError.message}`, apiError.response?.data);
       throw new InternalServerErrorException(
-        `Lỗi AI Provider: ${apiError.response?.data?.msg || apiError.message}`,
+        `AI Provider error: ${apiError.response?.data?.msg || apiError.message}`,
       );
     }
   }
@@ -66,7 +66,7 @@ export class ViduProvider implements AIProvider {
       this.logger.error(
         `[GetVoice Proxy Error]: ${error.response?.data?.msg || error.message}`,
       );
-      throw new InternalServerErrorException('Không thể lấy danh sách giọng nói');
+      throw new InternalServerErrorException('Unable to fetch voice list');
     }
   }
 }

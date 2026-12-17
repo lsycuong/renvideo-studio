@@ -42,13 +42,13 @@ export class AccountService {
   async findOne(id: number): Promise<UserDto> {
     const account = await this.accountRepository.findOne({ where: { id } });
     if (!account)
-      throw new NotFoundException(`User với ID ${id} không tồn tại`);
+      throw new NotFoundException(`User with ID ${id} not found`);
     return this.mapToUserDto(account);
   }
 
   async changePassword(userId: number, newPass: string) {
     if (newPass.length < 6)
-      throw new BadRequestException('Mật khẩu tối thiểu 6 ký tự');
+      throw new BadRequestException('Password must be at least 6 characters');
 
     const hashedPassword = await argon2.hash(newPass);
     await this.accountRepository.update(userId, {
@@ -56,13 +56,13 @@ export class AccountService {
       updatePass: new Date(),
       refreshToken: null,
     });
-    return { message: 'Đổi mật khẩu thành công' };
+    return { message: 'Password changed successfully' };
   }
 
   async resetPasswordByEmail(email: string) {
     const account = await this.accountRepository.findOne({ where: { email } });
     if (!account)
-      throw new NotFoundException('Email không tồn tại trong hệ thống');
+      throw new NotFoundException('Email does not exist in the system');
 
     const token = uuidv4();
     await this.accountRepository.update(account.id, { forgotToken: token });
@@ -70,25 +70,25 @@ export class AccountService {
     const clientUrl = this.configService.get<string>('CLIENT_URL');
     const resetLink = `${clientUrl}/pages/change?email=${email}&token=${token}`;
     try {
-      const subject = 'Khôi phục mật khẩu tài khoản';
+      const subject = 'Reset Your Account Password';
       const html = `
         <div style="font-family: Arial, sans-serif; padding: 20px; max-width: 600px; margin: auto; border: 1px solid #eee; border-radius: 10px;">
-          <h2 style="color: #333;">Yêu cầu đặt lại mật khẩu</h2>
-          <p>Chào bạn, chúng tôi nhận được yêu cầu đặt lại mật khẩu cho tài khoản của bạn.</p>
-          <p>Nhấn vào nút bên dưới để tiến hành (Link có hiệu lực trong thời gian ngắn):</p>
+          <h2 style="color: #333;">Password Reset Request</h2>
+          <p>Hello, we received a request to reset the password for your account.</p>
+          <p>Click the button below to proceed (this link is valid for a short time):</p>
           <div style="text-align: center; margin: 30px 0;">
-            <a href="${resetLink}" style="background-color: #007bff; color: white; padding: 12px 25px; text-decoration: none; border-radius: 5px; font-weight: bold;">Đặt lại mật khẩu</a>
+            <a href="${resetLink}" style="background-color: #007bff; color: white; padding: 12px 25px; text-decoration: none; border-radius: 5px; font-weight: bold;">Reset Password</a>
           </div>
-          <p style="color: #777; font-size: 12px;">Nếu bạn không yêu cầu, vui lòng bỏ qua email này hoặc liên hệ hỗ trợ nếu cần thiết.</p>
+          <p style="color: #777; font-size: 12px;">If you did not request this, please ignore this email or contact support if needed.</p>
         </div>
       `;
       await this.sendMail(email, subject, html);
     } catch (error) {
-      console.error('Send mail error:', error); // Log lỗi ra server
-      throw new InternalServerErrorException('Không thể gửi email lúc này');
+      console.error('Send mail error:', error);
+      throw new InternalServerErrorException('Unable to send email at this time');
     }
 
-    return { message: 'Link khôi phục đã được gửi tới email của bạn' };
+    return { message: 'Password reset link has been sent to your email' };
   }
 
   async resetPasswordByToken(email: string, token: string, newPass: string) {
@@ -97,7 +97,7 @@ export class AccountService {
     });
 
     if (!account)
-      throw new BadRequestException('Token không hợp lệ hoặc đã hết hạn');
+      throw new BadRequestException('Invalid or expired token');
 
     const hashedPassword = await argon2.hash(newPass);
 
@@ -107,7 +107,7 @@ export class AccountService {
       updatePass: new Date(),
     });
 
-    return { message: 'Đặt lại mật khẩu thành công' };
+    return { message: 'Password reset successfully' };
   }
 
   async delete(id: number): Promise<void> {
@@ -115,7 +115,7 @@ export class AccountService {
 
     if (result.affected === 0) {
       throw new NotFoundException(
-        `Không tìm thấy tài khoản với ID ${id} để xóa`,
+        `Account with ID ${id} not found for deletion`,
       );
     }
   }

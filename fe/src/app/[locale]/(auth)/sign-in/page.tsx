@@ -1,6 +1,6 @@
 import { ChevronLeft } from "lucide-react";
 import { Link } from "@/i18n/navigation";
-import FormSignIn from "../../../../components/common/auth/sign-in";
+import FormSignIn from "@/components/ui/auth/sign-in";
 
 export default function SignInPage() {
   return (

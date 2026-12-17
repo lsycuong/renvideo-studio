@@ -146,7 +146,7 @@ export class AuthService {
     const existing = await this.accountRepo.findOne({ where: { email } });
 
     if (existing && existing.password) {
-      throw new ConflictException('Email này đã được đăng ký và xác thực');
+      throw new ConflictException('This email is already registered and verified');
     }
 
     const code = Math.floor(100000 + Math.random() * 900000).toString();
@@ -202,20 +202,20 @@ The OMni AI Team </p>`;
         },
       );
 
-      return { message: 'Mã xác nhận đang được gửi vào Email của bạn' };
+      return { message: 'Verification code is being sent to your email' };
     } catch (error) {
-      throw new InternalServerErrorException('Lỗi gửi mail, vui lòng thử lại');
+      throw new InternalServerErrorException('Failed to send email, please try again');
     }
   }
 
   async verifyCode(email: string, code: string) {
     const user = await this.accountRepo.findOne({ where: { email } });
 
-    if (!user) throw new BadRequestException('Email không tồn tại');
+    if (!user) throw new BadRequestException('Email does not exist');
     if (user.verificationCode !== code)
-      throw new BadRequestException('Mã xác nhận không đúng');
+      throw new BadRequestException('Invalid verification code');
     if (!user.verificationExpires || new Date() > user.verificationExpires) {
-      throw new BadRequestException('Mã đã hết hạn');
+      throw new BadRequestException('Verification code has expired');
     }
 
     return { valid: true };
@@ -226,14 +226,14 @@ The OMni AI Team </p>`;
       where: { email: dto.email },
     });
 
-    if (!user) throw new UnauthorizedException('Yêu cầu không hợp lệ');
+    if (!user) throw new UnauthorizedException('Invalid request');
 
     if (user.verificationCode !== code) {
-      throw new BadRequestException('Mã xác nhận không chính xác');
+      throw new BadRequestException('Incorrect verification code');
     }
 
     if (!user.verificationExpires || new Date() > user.verificationExpires) {
-      throw new BadRequestException('Mã xác nhận đã hết hạn');
+      throw new BadRequestException('Verification code has expired');
     }
 
     const userName = await this.generateUsername(
@@ -261,7 +261,7 @@ The OMni AI Team </p>`;
     await this.setAuthCookies(res, tokens);
 
     return {
-      message: 'Đăng ký thành công',
+      message: 'Registration successful',
       user: {
         id: user.id,
         email: user.email,
@@ -283,18 +283,18 @@ The OMni AI Team </p>`;
       where: { email: dto.email },
     });
     if (!user || !user.password)
-      throw new UnauthorizedException('Thông tin đăng nhập không chính xác');
+      throw new UnauthorizedException('Invalid login credentials');
 
     const isMatch = await argon2.verify(user.password, dto.password);
     if (!isMatch)
-      throw new UnauthorizedException('Thông tin đăng nhập không chính xác');
+      throw new UnauthorizedException('Invalid login credentials');
 
     const tokens = await this.getTokens(user.id, user.email);
     await this.updateRefreshToken(user.id, tokens.refreshToken);
     await this.setAuthCookies(res, tokens);
 
     return {
-      message: 'Đăng nhập thành công',
+      message: 'Login successful',
       user: {
         id: user.id,
         fullName: user.fullName,
@@ -348,7 +348,7 @@ The OMni AI Team </p>`;
     res.clearCookie('refresh_token', clearOptions);
     res.clearCookie('csrf_token', clearOptions);
 
-    return { message: 'Đăng xuất thành công' };
+    return { message: 'Logout successful' };
   }
 
   async updateRefreshToken(userId: number, rt: string) {
@@ -406,7 +406,7 @@ The OMni AI Team </p>`;
       }
 
       if (!user) {
-        throw new UnauthorizedException('Không thể khởi tạo tài khoản');
+        throw new UnauthorizedException('Failed to initialize account');
       }
 
       const tokens = await this.getTokens(user.id, user.email);
@@ -431,7 +431,7 @@ The OMni AI Team </p>`;
       };
     } catch (e) {
       console.error('Google Auth Error:', e.response?.data || e.message);
-      throw new UnauthorizedException('Xác thực Google thất bại');
+      throw new UnauthorizedException('Google authentication failed');
     }
   }
 
@@ -454,7 +454,7 @@ The OMni AI Team </p>`;
       ],
     });
 
-    if (!user) throw new UnauthorizedException('Người dùng không tồn tại');
+    if (!user) throw new UnauthorizedException('User does not exist');
     return user;
   }
 }

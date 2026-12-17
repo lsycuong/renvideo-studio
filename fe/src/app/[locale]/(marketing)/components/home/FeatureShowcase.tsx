@@ -13,14 +13,14 @@ export default function FeatureShowcase() {
         {/* Section Header */}
         <div className="max-w-3xl mb-16">
           <h2 className="text-3xl md:text-5xl font-bold text-white mb-6 leading-tight">
-            Sức mạnh vô hạn cho <br />
+            Limitless power for <br />
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-purple-400">
-              Trí tưởng tượng của bạn.
+              your imagination.
             </span>
           </h2>
           <p className="text-lg text-gray-400">
-            Bộ công cụ toàn diện giúp bạn kiểm soát từng pixel, từ ý tưởng sơ
-            khai đến tác phẩm điện ảnh hoàn chỉnh.
+            A comprehensive toolkit that gives you pixel-level control, from
+            initial concept to finished cinematic output.
           </p>
         </div>
 
@@ -42,11 +42,11 @@ export default function FeatureShowcase() {
                   </h3>
                 </div>
                 <p className="text-gray-400 max-w-lg mb-4">
-                  Nhập prompt và xem AI biến ngôn từ thành những thước phim 4K
-                  sống động với độ chính xác vật lý cao.
+                  Enter a prompt and watch AI turn words into vivid 4K footage
+                  with high physical fidelity.
                 </p>
                 <div className="inline-flex items-center text-sm font-medium text-purple-400 group-hover:text-purple-300">
-                  Thử ngay{" "}
+                  Try now{" "}
                   <MoveRight className="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" />
                 </div>
               </div>
@@ -65,8 +65,8 @@ export default function FeatureShowcase() {
                   Image to Video
                 </h3>
                 <p className="text-sm text-gray-400">
-                  Thổi hồn vào ảnh tĩnh. Tạo chuyển động điện ảnh từ bất kỳ bức
-                  ảnh nào.
+                  Bring static photos to life. Create cinematic motion from any
+                  image.
                 </p>
               </div>
             </div>
@@ -81,11 +81,11 @@ export default function FeatureShowcase() {
               </div>
               <div>
                 <h3 className="text-xl font-bold text-white mb-2">
-                  Tốc độ tia chớp
+                  Lightning Speed
                 </h3>
                 <p className="text-sm text-gray-400">
-                  Render video nhanh gấp 10x so với các model truyền thống nhờ
-                  kiến trúc mới.
+                  Render videos up to 10x faster than legacy models with our
+                  next-gen pipeline.
                 </p>
               </div>
             </div>
@@ -98,17 +98,17 @@ export default function FeatureShowcase() {
                 <Maximize2 className="w-5 h-5 text-green-400" />
               </div>
               <h3 className="text-2xl font-bold text-white mb-3">
-                AI Upscale lên 8K
+                AI Upscale up to 8K
               </h3>
               <p className="text-gray-400 mb-6">
-                Video sắc nét đến từng chi tiết. Công nghệ nội suy và siêu phân
-                giải giúp video của bạn sẵn sàng cho màn ảnh rộng.
+                Crisp detail in every frame. Temporal interpolation and
+                super-resolution prepare your video for the big screen.
               </p>
               <Link
                 href="/app"
                 className="w-fit px-5 py-2 rounded-full bg-white/10 hover:bg-white text-white hover:text-black font-medium transition-all text-sm"
               >
-                Khám phá AI
+                Explore AI
               </Link>
             </div>
             <div className="md:w-1/2 h-full bg-white/5 relative overflow-hidden">

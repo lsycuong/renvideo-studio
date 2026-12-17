@@ -96,7 +96,7 @@ export default function PaymentView({
     const isNameValid = cardName.toUpperCase() === VALID_NAME;
 
     if (!isCardValid || !isExpiryValid || !isCvcValid || !isNameValid) {
-      setCardError("Thông tin thẻ không chính xác. Vui lòng kiểm tra lại.");
+      setCardError("Invalid card details. Please check and try again.");
       return;
     }
 
@@ -162,7 +162,7 @@ export default function PaymentView({
               <span className="font-semibold">{planName}</span>
             </div>
             <div className="flex justify-between items-center text-sm">
-              <span className="text-zinc-400">Chu kỳ</span>
+              <span className="text-zinc-400">Billing Cycle</span>
               <span className="font-semibold text-white">
                 {isMonthly ? t("cycle_monthly") : t("cycle_yearly")}
               </span>

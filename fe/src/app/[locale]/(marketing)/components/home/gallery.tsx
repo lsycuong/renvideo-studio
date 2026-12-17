@@ -601,7 +601,7 @@ export default function GallerySection() {
             <div className="inline-flex justify-center items-center w-16 h-16 rounded-full bg-white/5 mb-4">
               <Search className="text-white/20 w-8 h-8" />
             </div>
-            <p className="text-gray-500">Không tìm thấy kết quả nào phù hợp.</p>
+            <p className="text-gray-500">No matching results found.</p>
           </div>
         )}
 

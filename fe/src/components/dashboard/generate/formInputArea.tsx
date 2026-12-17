@@ -102,8 +102,8 @@ export default function FormInputArea({
             <VideoIcon size={14} className="text-cyan-400" />
             <h2 className="font-bold text-[11px] text-zinc-300 uppercase tracking-widest">
               {generationType === "mimic"
-                ? "Video Chuyển Động Mẫu"
-                : "Video Gốc"}
+                ? "Motion Reference Video"
+                : "Source Video"}
             </h2>
           </div>
 
@@ -152,7 +152,7 @@ export default function FormInputArea({
           <div className="flex items-center gap-2 mb-2">
             <Music size={14} className="text-pink-400" />
             <h2 className="font-bold text-[11px] text-zinc-300 uppercase tracking-widest">
-              File Âm Nhạc (10s - 180s)
+              Audio Track (10s - 180s)
             </h2>
           </div>
           <div className="min-h-[110px] w-full">
@@ -204,13 +204,13 @@ export default function FormInputArea({
           <div className="flex items-center gap-2 mb-1">
             <ScanFace size={14} className="text-pink-400" />
             <h2 className="font-bold text-[11px] text-zinc-300 uppercase tracking-widest">
-              Vật thể cần thay (Object)
+              Target Object
             </h2>
           </div>
           <input
             value={targetObject}
             onChange={(e) => setTargetObject && setTargetObject(e.target.value)}
-            placeholder="Ví dụ: white t-shirt, black car..."
+            placeholder="e.g. white t-shirt, black car..."
             className="w-full bg-[var(--surface)] border border-white/10 focus:border-pink-500/50 rounded-xl px-4 py-3 text-sm text-zinc-200 outline-none transition-all placeholder:text-zinc-600"
           />
         </div>

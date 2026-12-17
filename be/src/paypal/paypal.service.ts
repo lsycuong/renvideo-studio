@@ -132,7 +132,7 @@ export class PaypalService {
             currency_code: 'USD',
             value: amount,
           },
-          description: `Mua gói ${productId} - Số lượng: ${quantity}`,
+          description: `Purchase ${productId} - Quantity: ${quantity}`,
         },
       ],
       application_context: {

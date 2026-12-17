@@ -159,7 +159,7 @@ export class GenerationService {
     );
 
     if (creditsCost <= 0) {
-      throw new BadRequestException('Cấu hình Model/Resolution không hợp lệ.');
+      throw new BadRequestException('Invalid Model/Resolution configuration.');
     }
 
     // 3.2 Transaction: Trừ tiền & Gọi API
@@ -173,9 +173,9 @@ export class GenerationService {
         where: { id: userId },
         lock: { mode: 'pessimistic_write' },
       });
-      if (!account) throw new NotFoundException('Tài khoản không tồn tại');
+      if (!account) throw new NotFoundException('Account does not exist');
       if (account.credits < creditsCost)
-        throw new BadRequestException('Không đủ credits.');
+        throw new BadRequestException('Insufficient credits.');
 
       account.credits -= creditsCost;
       await queryRunner.manager.save(Account, account);
@@ -322,7 +322,7 @@ export class GenerationService {
     if (!localTask) throw new NotFoundException('Task not found');
 
     // Check owner (nếu cần strict security)
-    if (localTask.userId !== userId) throw new ForbiddenException('Không có quyền truy cập task này');
+    if (localTask.userId !== userId) throw new ForbiddenException('You do not have permission to access this task');
 
     try {
       const provider = this.providerFactory.getProvider(localTask.model || localTask.generate);
@@ -569,7 +569,7 @@ export class GenerationService {
     } catch (error: any) {
       this.logger.error(error.message);
       throw new InternalServerErrorException(
-        'Không thể lấy danh sách giọng nói',
+        'Unable to fetch voice list',
       );
     }
   }

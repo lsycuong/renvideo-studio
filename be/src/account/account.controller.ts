@@ -70,6 +70,6 @@ export class AccountController {
   @Roles('admin')
   async remove(@Param('id') id: number) {
     await this.accountService.delete(id);
-    return { message: 'Xóa tài khoản thành công' };
+    return { message: 'Account deleted successfully' };
   }
 }

@@ -92,7 +92,7 @@ export const useAuthStore = create<AuthState>()(
         } catch (err: any) {
           set({ loading: false });
 
-          let errorMessage = "Đăng nhập thất bại";
+          let errorMessage = "Login failed";
           if (err.message) {
             errorMessage = Array.isArray(err.message)
               ? err.message[0]
@@ -120,7 +120,7 @@ export const useAuthStore = create<AuthState>()(
           set({ loading: false });
           return {
             success: false,
-            errors: { global: err.message || "Google Login thất bại" },
+            errors: { global: err.message || "Google login failed" },
           };
         }
       },
@@ -143,7 +143,7 @@ export const useAuthStore = create<AuthState>()(
           set({ loading: false });
           return {
             success: false,
-            errors: { global: err.message || "Không thể gửi mã xác nhận" },
+            errors: { global: err.message || "Failed to send verification code" },
           };
         }
       },
@@ -162,7 +162,7 @@ export const useAuthStore = create<AuthState>()(
           set({ loading: false });
           return {
             success: false,
-            errors: { global: err.message || "Mã không hợp lệ" },
+            errors: { global: err.message || "Invalid verification code" },
           };
         }
       },
@@ -184,7 +184,7 @@ export const useAuthStore = create<AuthState>()(
           return { success: true };
         } catch (err: any) {
           set({ loading: false });
-          let errorMessage = "Đăng ký thất bại";
+          let errorMessage = "Registration failed";
           if (err.message) {
             errorMessage = Array.isArray(err.message)
               ? err.message[0]

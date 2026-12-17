@@ -116,7 +116,7 @@ export default function Footer() {
                     <Phone size={14} /> +84 865 811 722
                   </a>
 
-                  {/* CỰC KỲ QUAN TRỌNG: Nên dùng email tên miền thay vì @gmail.com để chuyên nghiệp hơn */}
+                  {/* Contact Email */}
                   <a
                     href="mailto:opthousandcontact@gmail.com"
                     className="text-zinc-400 hover:text-white text-sm flex items-center gap-2 transition-colors w-fit"

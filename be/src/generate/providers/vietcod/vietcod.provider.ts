@@ -119,7 +119,7 @@ export class VietcodProvider implements AIProvider {
       }
 
       if (!imageUrl) {
-        throw new Error('Không nhận được URL hoặc dữ liệu ảnh từ Vietcod API');
+        throw new Error('No image URL or image data received from Vietcod API');
       }
 
       const taskId = `vietcod-img-${Date.now()}-${Math.random().toString(36).slice(2, 8)}`;
@@ -137,7 +137,7 @@ export class VietcodProvider implements AIProvider {
         apiError.response?.data?.msg ||
         apiError.message;
       this.logger.error(`Vietcod Image API Error: ${errMsg}`, apiError.response?.data);
-      throw new InternalServerErrorException(`Lỗi Vietcod Image API: ${errMsg}`);
+      throw new InternalServerErrorException(`Vietcod Image API error: ${errMsg}`);
     }
   }
 
@@ -172,7 +172,7 @@ export class VietcodProvider implements AIProvider {
       const data = apiResponse.data;
       const taskId = data?.id || data?.task_id || data?.data?.task_id;
       if (!taskId) {
-        throw new Error('Không nhận được task_id từ Vietcod Video API');
+        throw new Error('No task_id received from Vietcod Video API');
       }
 
       return {
@@ -188,7 +188,7 @@ export class VietcodProvider implements AIProvider {
         apiError.response?.data?.msg ||
         apiError.message;
       this.logger.error(`Vietcod Video API Error: ${errMsg}`, apiError.response?.data);
-      throw new InternalServerErrorException(`Lỗi Vietcod Video API: ${errMsg}`);
+      throw new InternalServerErrorException(`Vietcod Video API error: ${errMsg}`);
     }
   }
 

@@ -51,7 +51,7 @@ export default function AuthWrapper({
           router.push("/home");
         }
       } else {
-        alert(result.errors?.global || "Google Login thất bại");
+        alert(result.errors?.global || "Google login failed");
       }
     },
     onError: (error) => {
@@ -127,7 +127,7 @@ export default function AuthWrapper({
                 </div>
                 <div className="relative flex justify-center text-[10px] uppercase">
                   <span className="bg-transparent px-4 backdrop-blur-sm text-zinc-300 font-black tracking-[0.2em]">
-                    Hoặc với Email
+                    Or continue with Email
                   </span>
                 </div>
               </div>

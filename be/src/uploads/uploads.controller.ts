@@ -57,7 +57,7 @@ export class UploadsController {
         if (!isImage && !isVideo && !(isAudio || isAudioType)) {
           return cb(
             new BadRequestException(
-              'Chỉ chấp nhận file: Ảnh (jpg, png...), Video (mp4, mov...) hoặc Audio (mp3, wav, aac...)',
+              'Only Image (jpg, png...), Video (mp4, mov...), or Audio (mp3, wav, aac...) files are accepted',
             ),
             false,
           );
@@ -98,7 +98,7 @@ export class UploadsController {
   )
   async uploadFile(@UploadedFile() file: Express.Multer.File) {
     if (!file) {
-      throw new BadRequestException('File không hợp lệ hoặc quá lớn');
+      throw new BadRequestException('Invalid file or file too large');
     }
 
     // [UPDATE] Xác định loại file để trả về response
@@ -117,7 +117,7 @@ export class UploadsController {
 
     return {
       success: true,
-      message: 'Tải lên thành công',
+      message: 'Upload successful',
       url: fileUrl,
       type: type, // image | video | audio
       mimetype: file.mimetype,
@@ -129,26 +129,26 @@ export class UploadsController {
     @Body('filePath') filePath: string,
     @GetCurrentUserId() userId: number,
   ) {
-    if (!userId) throw new ForbiddenException('Yêu cầu đăng nhập');
+    if (!userId) throw new ForbiddenException('Login required');
     if (!filePath) throw new BadRequestException('filePath is required');
 
     const normalizedPath = filePath.replace(/^\/public\/uploads\//, '');
     const fullPath = resolve(this.baseUploadPath, normalizedPath);
 
     if (!fullPath.startsWith(this.baseUploadPath)) {
-      throw new ForbiddenException('Không có quyền truy cập đường dẫn này');
+      throw new ForbiddenException('Access denied for this file path');
     }
 
     try {
       if (existsSync(fullPath)) {
         unlinkSync(fullPath);
-        return { success: true, message: 'Xóa file thành công' };
+        return { success: true, message: 'File deleted successfully' };
       } else {
-        return { success: false, message: 'Không tìm thấy file trên server' };
+        return { success: false, message: 'File not found on server' };
       }
     } catch (err) {
-      console.error('Xóa file thất bại:', err);
-      return { success: false, message: 'Lỗi khi xóa file' };
+      console.error('Failed to delete file:', err);
+      return { success: false, message: 'Error deleting file' };
     }
   }
 }

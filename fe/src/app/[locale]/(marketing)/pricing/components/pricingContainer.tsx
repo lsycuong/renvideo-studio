@@ -53,7 +53,7 @@ export default function PricingContainer() {
     const dodoProductId = DODO_PRODUCT_MAPPING[plan.id]?.[billingCycle];
 
     if (!dodoProductId) {
-      alert("Cấu hình gói này hiện chưa khả dụng. Vui lòng thử lại sau.");
+      alert("This plan configuration is currently unavailable. Please try again later.");
       return;
     }
 
@@ -69,11 +69,11 @@ export default function PricingContainer() {
       if (response.success && response.data?.checkout_url) {
         window.location.href = response.data.checkout_url;
       } else {
-        throw new Error(response.message || "Mã phản hồi không hợp lệ từ Server");
+        throw new Error(response.message || "Invalid response from server");
       }
     } catch (error: any) {
       console.error("PayPal Checkout Error:", error);
-      alert("Thất bại khi khởi tạo thanh toán: " + (error.message || "Lỗi hệ thống"));
+      alert("Failed to initialize checkout: " + (error.message || "System error"));
       setIsRedirecting(false);
     }
   };

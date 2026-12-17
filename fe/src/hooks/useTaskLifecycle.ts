@@ -56,7 +56,7 @@ export const useTaskLifecycle = (
           eventSource.close();
         } else if (["failed", "cancelled", "error"].includes(currentStatus)) {
           const msg = dataPayload.msg || "Server error occurred";
-          setCodeError("Lỗi: " + msg);
+          setCodeError("Error: " + msg);
           setTaskId(null);
           setIsProcessing(false);
           eventSource.close();
@@ -93,7 +93,7 @@ export const useTaskLifecycle = (
           eventSource.close();
           clearInterval(pollInterval);
         } else if (["failed", "cancelled", "error"].includes(currentStatus)) {
-          setCodeError("Lỗi: Tạo tác vụ thất bại");
+          setCodeError("Error: Task generation failed");
           setTaskId(null);
           setIsProcessing(false);
           eventSource.close();

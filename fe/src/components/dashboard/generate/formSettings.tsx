@@ -128,16 +128,16 @@ export default function FormSettings({
         <div className="flex items-center gap-2">
           <Settings2 size={14} className="text-zinc-500" />
           <h2 className="font-bold text-[11px] text-zinc-500 uppercase tracking-[0.2em]">
-            Cấu hình đầu ra
+            Output Configuration
           </h2>
         </div>
         <div className="p-4 rounded-xl bg-zinc-900/30 border border-white/5 flex items-start gap-3">
           <Info size={16} className="text-cyan-500 mt-0.5 shrink-0" />
           <div className="space-y-1">
-            <p className="text-xs text-zinc-300 font-bold">Cấu hình tự động</p>
+            <p className="text-xs text-zinc-300 font-bold">Auto Configuration</p>
             <p className="text-[10px] text-zinc-500 leading-relaxed">
-              Chế độ này sẽ tự động tối ưu hóa các thông số (Tỷ lệ, Thời lượng,
-              Độ phân giải) dựa trên video/ảnh đầu vào của bạn.
+              This mode automatically optimizes parameters (aspect ratio,
+              duration, resolution) based on your input media.
             </p>
           </div>
         </div>
@@ -312,7 +312,7 @@ export default function FormSettings({
       {supportsMimicAudio && (
         <div className="space-y-3">
           <label className="text-[10px] font-bold text-zinc-300 uppercase tracking-widest">
-            {t("original_audio", { defaultMessage: "Cài đặt âm thanh" })}
+            {t("original_audio", { defaultMessage: "Audio settings" })}
           </label>
 
           <button
@@ -340,12 +340,12 @@ export default function FormSettings({
                     bgm ? "text-cyan-100" : "text-zinc-300"
                   }`}
                 >
-                  {bgm ? "Giữ âm thanh gốc" : "Tắt âm thanh"}
+                  {bgm ? "Keep original audio" : "Mute audio"}
                 </p>
                 <p className="text-[10px] text-zinc-500 mt-0.5">
                   {bgm
-                    ? "Video kết quả sẽ có âm thanh từ video gốc"
-                    : "Video kết quả sẽ không có tiếng"}
+                    ? "Output video will keep audio from the source video"
+                    : "Output video will be silent"}
                 </p>
               </div>
             </div>

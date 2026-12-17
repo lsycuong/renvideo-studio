@@ -7,32 +7,32 @@ import {
 } from 'class-validator';
 
 export class LoginDto {
-  @IsEmail({}, { message: 'Email không đúng định dạng' })
-  @IsNotEmpty({ message: 'Email không được để trống' })
+  @IsEmail({}, { message: 'Invalid email format' })
+  @IsNotEmpty({ message: 'Email must not be empty' })
   email: string;
 
   @IsString()
-  @IsNotEmpty({ message: 'Mật khẩu không được để trống' })
+  @IsNotEmpty({ message: 'Password must not be empty' })
   password: string;
 }
 
 export class RegisterDto {
-  @IsEmail({}, { message: 'Email không đúng định dạng' })
-  @IsNotEmpty({ message: 'Email không được để trống' })
+  @IsEmail({}, { message: 'Invalid email format' })
+  @IsNotEmpty({ message: 'Email must not be empty' })
   email: string;
 
   @IsString()
-  @MinLength(8, { message: 'Mật khẩu phải từ 8 ký tự' })
+  @MinLength(8, { message: 'Password must be at least 8 characters' })
   password: string;
 
   @IsString()
-  @IsNotEmpty({ message: 'First Name không được để trống' })
+  @IsNotEmpty({ message: 'First Name must not be empty' })
   @MinLength(3)
   @MaxLength(50)
   firstName: string;
 
   @IsString()
-  @IsNotEmpty({ message: 'Last Name không được để trống' })
+  @IsNotEmpty({ message: 'Last Name must not be empty' })
   @MinLength(3)
   @MaxLength(50)
   lastName: string;

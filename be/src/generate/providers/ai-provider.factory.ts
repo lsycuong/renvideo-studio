@@ -27,7 +27,7 @@ export class AIProviderFactory {
 
   getProvider(modelPrefix: string): AIProvider {
     if (!modelPrefix) {
-      throw new BadRequestException('Model prefix không được để trống');
+      throw new BadRequestException('Model prefix must not be empty');
     }
 
     const lower = modelPrefix.toLowerCase();
@@ -41,6 +41,6 @@ export class AIProviderFactory {
       return this.viduProvider;
     }
 
-    throw new BadRequestException(`AI Provider for ${modelPrefix} không được hỗ trợ`);
+    throw new BadRequestException(`AI Provider for ${modelPrefix} is not supported`);
   }
 }

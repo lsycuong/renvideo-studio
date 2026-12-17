@@ -17,49 +17,48 @@ import { motion, AnimatePresence } from "framer-motion";
 // --- CẤU HÌNH HƯỚNG DẪN (Nên tách ra file constants) ---
 const GUIDE_STEPS: Record<string, { title: string; steps: string[] }> = {
   text2video: {
-    title: "Hướng dẫn Text to Video",
+    title: "Text to Video Guide",
     steps: [
-      "Nhập mô tả chi tiết về video bạn muốn tạo vào ô Prompt.",
-      "Chọn tỷ lệ khung hình (16:9, 9:16...) phù hợp với nền tảng.",
-      "Chọn phong cách (Style) mong muốn.",
-      "Nhấn 'Tạo Video' và đợi kết quả.",
+      "Enter a detailed description of the video you want to create in the Prompt box.",
+      "Choose an aspect ratio (16:9, 9:16...) that fits your target platform.",
+      "Select your desired visual style.",
+      "Click 'Generate' and wait for the result.",
     ],
   },
   img2video: {
-    title: "Hướng dẫn Image to Video",
+    title: "Image to Video Guide",
     steps: [
-      "Upload một bức ảnh chất lượng cao làm khởi đầu.",
-      "Nhập mô tả hành động bạn muốn xảy ra trong ảnh.",
-      "Điều chỉnh tham số chuyển động (nếu có).",
-      "Nhấn 'Tạo Video' để biến ảnh tĩnh thành động.",
+      "Upload a high-quality image as the starting frame.",
+      "Describe the action or motion you want to happen in the image.",
+      "Adjust motion parameters if available.",
+      "Click 'Generate' to bring the static image to life.",
     ],
   },
   mimic: {
-    // Mimic / Trending Replicate
-    title: "Hướng dẫn Motion Sync (Mimic)",
+    title: "Motion Sync (Mimic) Guide",
     steps: [
-      "Bước 1: Upload 'Video Chuyển Động Mẫu' (Video gốc chứa điệu nhảy/hành động).",
-      "Bước 2: Upload 'Ảnh Nhân Vật' (1-7 ảnh) người bạn muốn ghép vào.",
-      "Bước 3: Chọn 'Giữ âm thanh gốc' nếu muốn giữ nhạc từ video mẫu.",
-      "Bước 4: Nhấn tạo và xem nhân vật của bạn thực hiện chuyển động!",
+      "Step 1: Upload a 'Motion Reference Video' (source video with the dance or action).",
+      "Step 2: Upload 'Character Images' (1-7 photos) of the subject to animate.",
+      "Step 3: Enable 'Keep original audio' if you want to preserve the source track.",
+      "Step 4: Click Generate to watch your character perform the motion.",
     ],
   },
   "one-click-mv": {
-    title: "Hướng dẫn AI Music Video",
+    title: "AI Music Video Guide",
     steps: [
-      "Bước 1: Upload file âm thanh (Bài hát/Giọng đọc) dài 10s - 180s.",
-      "Bước 2: Upload bộ ảnh (Style/Model) để tạo không khí cho MV (Tối đa 7 ảnh).",
-      "Bước 3: Hệ thống sẽ tự động đồng bộ nhịp điệu để tạo ra video MV.",
-      "Lưu ý: Chất lượng ảnh càng cao, MV càng đẹp.",
+      "Step 1: Upload an audio file (song or voice track) between 10s and 180s.",
+      "Step 2: Upload reference images (style/model, up to 7 images) to set the MV look.",
+      "Step 3: The pipeline automatically syncs visuals to the audio rhythm.",
+      "Note: Higher-resolution reference images yield cleaner MV output.",
     ],
   },
   replace: {
-    title: "Hướng dẫn Video Replace",
+    title: "Video Replace Guide",
     steps: [
-      "Bước 1: Upload Video gốc.",
-      "Bước 2: Nhập tên vật thể cần thay (VD: 'white shirt').",
-      "Bước 3: Upload ảnh vật thể mới để thay thế.",
-      "Hệ thống sẽ tự động tracking và thay thế vật thể trong video.",
+      "Step 1: Upload the source video.",
+      "Step 2: Enter the target object name to replace (e.g., 'white shirt').",
+      "Step 3: Upload an image of the replacement object.",
+      "The pipeline tracks and replaces the target object across the video.",
     ],
   },
 };
@@ -203,10 +202,10 @@ export default function Form() {
           </div>
           <div className="text-center">
             <p className="text-zinc-200 text-sm font-black uppercase tracking-[0.2em]">
-              Khởi tạo Engine
+              Initializing Engine
             </p>
             <p className="text-zinc-300 text-[10px] mt-1 uppercase tracking-widest font-bold">
-              Đang đồng bộ cấu hình từ Server...
+              Syncing configuration from server...
             </p>
           </div>
         </div>
@@ -232,7 +231,7 @@ export default function Form() {
               className="text-zinc-400 group-hover:text-cyan-400 transition-colors"
             />
             <span className="text-[10px] font-bold text-zinc-400 group-hover:text-cyan-400 uppercase tracking-wider hidden sm:block">
-              Hướng dẫn
+              Guide
             </span>
           </button>
         </div>
@@ -330,7 +329,7 @@ export default function Form() {
                 <div className="flex items-center gap-2">
                   <Sparkles className="text-cyan-400" size={18} />
                   <h3 className="font-bold text-zinc-100 text-sm uppercase tracking-wider">
-                    {currentGuide?.title || "Hướng dẫn sử dụng"}
+                    {currentGuide?.title || "User Guide"}
                   </h3>
                 </div>
                 <button
@@ -361,7 +360,7 @@ export default function Form() {
                   onClick={() => setShowGuide(false)}
                   className="w-full cursor-pointer py-3 bg-white text-black font-bold rounded-xl text-sm hover:bg-zinc-200 transition-colors"
                 >
-                  Đã hiểu, bắt đầu ngay!
+                  Got it, let&apos;s start!
                 </button>
               </div>
             </motion.div>
