@@ -1,4 +1,4 @@
-﻿name: CI
+name: CI
 
 on:
   push:
@@ -18,8 +18,8 @@ jobs:
         working-directory: be
         run: |
           npm ci --legacy-peer-deps
-          npx tsc --noEmit
-      - name: Install & Lint Frontend
+          npx tsc -p tsconfig.build.json --noEmit
+      - name: Install & Typecheck Frontend
         working-directory: fe
         run: |
           npm ci --legacy-peer-deps
