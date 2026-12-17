@@ -1,7 +1,7 @@
 import { Sparkles, Zap, Check, ChevronDown, Brain } from "lucide-react";
 import { useState, useRef, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { ModelConfig } from "../../constants/models";
+import { ModelConfig } from "@/constants/models";
 import { useTranslations } from "next-intl";
 
 interface SelectModelProps {
